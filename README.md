@@ -53,4 +53,4 @@ I enjoy building **embedded systems, automation machines, robotics platforms, an
 # Connect With Me
 
 * GitHub: https://github.com/RigvedaSharma26
-* LinkedIn: Add your LinkedIn profile here
+* LinkedIn: https://www.linkedin.com/in/rigveda-sharma-50500726b
