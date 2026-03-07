@@ -1,4 +1,4 @@
-# 👨‍💻 Rigveda Sharma
+# Rigveda Sharma
 
 ### Embedded Systems | Robotics | IoT | Power Electronics
 
@@ -11,13 +11,14 @@ I enjoy building **embedded systems, automation machines, robotics platforms, an
 
 ##  Embedded Systems & IoT
 
-* **Earth Leakage Detection & Earthing Health Monitoring System**
-* **Battery Pack SOC & SOH Monitoring System**
+* Earth Leakage Detection & Earthing Health Monitoring System
+* Battery Pack SOC & SOH Monitoring System
 
 ## Robotics & Human-Machine Interaction
 
-* **Human Action Mimicking Robot**
-* **Bionic Arm using EMG Signals**
+* Human Action Mimicking Robot
+* Sampati - The Watcher
+* Bionic Arm using EMG Signals
 
 ## Automation & Smart Machines
 
@@ -31,10 +32,11 @@ I enjoy building **embedded systems, automation machines, robotics platforms, an
 
 * Synchro Control System (1:16 Ratio Control)
 
-## 🧠 AI & Software Applications
+## AI & Software Applications
 
 * SahayikaAI – Financial Literacy Platform
-
+* ContectoAI - Intelligent AI Data Dictionary
+* Drishyam - From Footage to Action
 ---
 
 # Technical Interests
@@ -50,5 +52,5 @@ I enjoy building **embedded systems, automation machines, robotics platforms, an
 
 # Connect With Me
 
-* GitHub: https://github.com/yourusername
+* GitHub: https://github.com/RigvedaSharma26
 * LinkedIn: Add your LinkedIn profile here
