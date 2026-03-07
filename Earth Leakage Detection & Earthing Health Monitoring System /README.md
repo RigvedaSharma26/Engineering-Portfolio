@@ -1,14 +1,14 @@
 # Overview of the Earth Leakage Detection and Earthing Health Monitoring System
 
-An Internet of Things-based electrical safety system called the Earth Leakage Detection and Earthing Health Monitoring System was created to keep an eye on the state of grounding systems in electrical installations. To avoid electrical risks, the system continuously detects leakage current, verifies earthing continuity, and assesses the general condition of the earthing system.
+The Earth Leakage Detection and Earthing Health Monitoring System is an IoT-based electrical safety solution designed to monitor the condition of grounding systems in electrical installations. The system continuously detects leakage current, checks earthing continuity, and evaluates the overall health of the earthing system to prevent electrical hazards.
 
 ## Important Elements
 
 * Microcontroller ESP32-S3 DevKitC-1
 * Current sensor ACS712
 * Voltage sensor ZMPT101B
-* Circuit for MOSFET switching
-* Module for GSM connectivity
+* MOSFET switching circuit
+* GSM communication module
 * I2C-enabled 16x2 LCD screen
 
 ## Features
