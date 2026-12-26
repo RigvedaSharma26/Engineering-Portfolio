@@ -1,24 +1,29 @@
-# Overview of an Inverter Circuit Using SG3524
+# 🔌 Inverter Circuit Using SG3524
 
-The Inverter Circuit Using SG3524 is a power electronics project that converts direct current (DC) from a battery source into alternating current (AC). The system uses a PWM controller to generate switching signals for MOSFET-based power conversion.
+A power electronics project that converts **DC from a battery into AC**, using an SG3524 PWM controller to switch MOSFETs that drive a step-up transformer.
 
-## Key Elements
+![SG3524](https://img.shields.io/badge/SG3524_PWM-1b6ca8?style=flat-square)
+![Conversion](https://img.shields.io/badge/DC_→_AC-2c7da0?style=flat-square)
+![Power](https://img.shields.io/badge/Power_Electronics-468faf?style=flat-square)
 
-* PWM controller IC SG3524N
-* MOSFETs 90NF03L
-* Step-up transformer 12-0-12
-* Transistors BC557
-* Capacitors and Zener diodes
+## How it works
 
-## Features
+```mermaid
+flowchart LR
+    A[DC battery] --> C[MOSFET power stage]
+    B[SG3524 PWM controller] --> C
+    C --> D[Step-up transformer]
+    D --> E[AC output]
+```
 
-* PWM-driven inverter architecture
-* Effective regulation of MOSFET switching
-* Power conversion from DC to AC
-* An experimental environment for learning about power electronics
+## Components
+
+| Part | Role |
+|---|---|
+| SG3524N | PWM switching signals |
+| 90NF03L MOSFETs | Power switching |
+| 12-0-12 transformer | Voltage step-up |
+| BC557 transistors, capacitors, Zener diodes | Supporting circuitry |
 
 ## Applications
-
-* Systems for backup power
-* Systems of renewable energy
-* Teaching and experimenting with power electronics
+Backup power · Renewable energy systems · Power electronics learning
