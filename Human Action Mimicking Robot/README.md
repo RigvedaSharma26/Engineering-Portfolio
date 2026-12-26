@@ -1,23 +1,33 @@
-# Overview of Human Action Mimicking Robots
+# 🤖 Human Action Mimicking Robot
 
-The Human Action Mimicking Robot is a robotic platform designed to replicate human movements and interactions. The project explores concepts in robotics, motion control, and human-robot interaction by integrating sensors, servo motors, and camera systems.
+A robotic platform that **replicates human movements** and interacts with people, combining servo motion, camera input and speech.
 
-## Key Elements
+![Robotics](https://img.shields.io/badge/Robotics-1b6ca8?style=flat-square)
+![Servo](https://img.shields.io/badge/Servo_Control-2c7da0?style=flat-square)
+![HRI](https://img.shields.io/badge/Human--Robot_Interaction-468faf?style=flat-square)
 
-* Several servo motors
-* Modules of cameras for visual input
-* Speech module for audio communication
-* Control system based on microcontrollers
+## How it works
+
+```mermaid
+flowchart LR
+    A[Camera modules] --> B[Microcontroller-based control]
+    B --> C[Servo motors: movement]
+    B --> D[Speech module: audio]
+```
 
 ## Features
+- Mimics human motion using servo motors
+- Observes through camera input
+- Communicates by voice
 
-* Using servo motors to mimic human motion
-* Capabilities for camera-based observation
-* Communication and voice interaction
-* A platform for researching human-robot interaction
+## Components
+
+| Part | Role |
+|---|---|
+| Servo motors | Movement |
+| Camera modules | Visual input |
+| Speech module | Audio communication |
+| Microcontroller | Control |
 
 ## Applications
-
-* Research on robotics
-* Studies on human-robot interaction
-* Platforms for educational robotics
+Robotics research · Human-robot interaction studies · Education
