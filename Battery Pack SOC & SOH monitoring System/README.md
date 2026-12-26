@@ -1,23 +1,26 @@
-# Overview of the Battery Pack SOC and SOH Monitoring System
+# 🔋 Battery Pack SOC & SOH Monitoring System
 
-The Battery Pack Monitoring System is designed to monitor the performance and health of a lithium-ion battery pack configured in a 7S7P arrangement. The system estimates the state of charge (SOC) and state of health (SOH) to ensure safe and efficient battery operation.
+Monitors a **7S7P lithium-ion (18650) battery pack** and estimates its state of charge (SOC) and state of health (SOH).
 
-## Key Components
+![Pack](https://img.shields.io/badge/Pack-7S7P_(49_cells)-1b6ca8?style=flat-square)
+![Cells](https://img.shields.io/badge/Cells-18650_Li--ion-2c7da0?style=flat-square)
 
-* Lithium-ion battery cells (18650)
-* Voltage monitoring circuits
-* Current sensing modules
-* Microcontroller-based monitoring algorithms
+## How it works
+
+```mermaid
+flowchart LR
+    A[7S7P battery pack] --> B[Voltage monitoring]
+    A --> C[Current sensing]
+    B --> D[Microcontroller]
+    C --> D
+    D --> E[SOC estimate]
+    D --> F[SOH estimate]
+```
 
 ## Features
+- State of charge estimation
+- Battery health monitoring and performance diagnostics
+- Multi-cell safety monitoring
 
-* Estimating the state of charge
-* Monitoring of health conditions
-* Diagnostics for battery performance
-* Multi-cell battery pack safety monitoring
-
-## Uses
-
-* Electric vehicle battery systems
-* Systems for storing energy
-* Research on battery management
+## Applications
+Electric vehicles · Energy storage · Battery management research
